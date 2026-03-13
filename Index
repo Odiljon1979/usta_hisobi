@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Усталар Ҳисоби</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f0f2f5;
+            margin: 0;
+            padding: 15px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .card {
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            width: 100%;
+            max-width: 400px;
+            padding: 20px;
+            margin-bottom: 20px;
+        }
+        h2 { color: #2c3e50; text-align: center; }
+        .stat-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+        }
+        .stat-item {
+            background: #e3f2fd;
+            padding: 15px;
+            border-radius: 12px;
+            text-align: center;
+        }
+        .stat-item b { display: block; font-size: 18px; color: #1976d2; }
+        .btn {
+            background: #4CAF50;
+            color: white;
+            border: none;
+            padding: 15px;
+            border-radius: 10px;
+            width: 100%;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+        .btn-expense { background: #f44336; }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <h2>Усталар Ҳисоби 🛠️</h2>
+        <div class="stat-grid">
+            <div class="stat-item">
+                <span>Жами тушум</span>
+                <b id="income">0 сўм</b>
+            </div>
+            <div class="stat-item">
+                <span>Харажатлар</span>
+                <b id="expense" style="color: #d32f2f;">0 сўм</b>
+            </div>
+        </div>
+    </div>
+
+    <div class="card">
+        <button class="btn" onclick="alert('Иш қўшилди')">➕ Иш қўшиш</button>
+        <button class="btn btn-expense" onclick="alert('Харажат ёзилди')">➖ Харажат ёзиш</button>
+        <button class="btn" style="background: #2196F3;" onclick="alert('Ҳисобот юкланмоқда')">📊 Ҳисобот кўриш</button>
+    </div>
+
+</body>
+</html>
